@@ -1,0 +1,2 @@
+timestamp_utc,symbol,old_target,new_target,peak_price,low_since_buy,decay_pct,reason
+2026-11-30T20:35:59Z,MNRO,9.07,,8.81,7.14,,time_stop_4_sessions;sessions_held=4;dd=-0.1333
