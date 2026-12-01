@@ -1,28 +1,35 @@
 symbol,entry_price,pct_change,skip_reason,guardrail_detail,fundamentals_guardrails_failed,evaluated_at,firing
-KIDZ,0.74,-0.19912621359223306,a6_reverse_split_proxy,split_ratio_proxy=4166.55;high_52w=3083.25,a6,2026-11-30T14:37:00Z,9:30
-THCH,1.01,-0.17886178861788615,a1_spread,spread_pct=0.2376,,2026-11-30T14:37:00Z,9:30
-ALLR,0.55,-0.17582417582417595,a7_stale_quote_anomaly,bid=0.065;ask=0.065;last_trade_price=0.55;note=bid_ask_disconnected_from_tape_judgment_skip,,2026-11-30T14:37:00Z,9:30
-DCX,0.9924,-0.17094017094017092,a2_atr,atr14_pct=0.856;atr3_pct=0.415,,2026-11-30T14:37:00Z,9:30
-MRAX,7.7748,-0.16139321911817672,a1_spread,spread_pct=0.1222,,2026-11-30T14:37:00Z,9:30
-FOFO,2.15,-0.16015625000000006,a1_spread,spread_pct=0.1814,,2026-11-30T14:37:00Z,9:30
-TGHL,0.2338,-0.15412445730824884,a3_prior_spike,peak_to_baseline_ratio=1.642;volume_spike_ratio=223.01,,2026-11-30T14:37:00Z,9:30
-SKDD,8.09,-0.1517671517671517,a8_leveraged_etf,industry=Investment Trusts Or Mutual Funds;description=2x inverse leveraged exposure SKHY,a8,2026-11-30T14:37:00Z,9:30
-WETO,0.5948,-0.14960058097312998,a6_reverse_split_proxy,split_ratio_proxy=235.37;high_52w=139.99,a6,2026-11-30T14:37:00Z,9:30
-GYGY,0.3001,-0.14395280235988203,a1_spread,spread_pct=0.122,,2026-11-30T14:37:00Z,9:30
-RAYA,0.7321,-0.1426774894249457,a1_spread,spread_pct=0.1393,,2026-11-30T14:37:00Z,9:30
-INEO,2.5423,-0.1400709219858156,a1_spread,spread_pct=0.2321,,2026-11-30T14:37:00Z,9:30
-TSXD,6.141,-0.13992801221271414,a8_leveraged_etf,industry=Investment Trusts Or Mutual Funds;description=-2x leveraged exposure top5 semis,a8,2026-11-30T14:37:00Z,9:30
-EHTH,0.3044,-0.1376832423110089,a5_compliance,financial_status_indicator=CC4;financial_status_description=Noncompliant,a5;a6,2026-11-30T14:37:00Z,9:30
-ACLZ,6.3543,-0.1297231795791826,a8_leveraged_etf,industry=(blank);description=2x leveraged exposure ACLS,a8,2026-11-30T14:37:00Z,9:30
-BMHL,3.46,-0.12716763005780346,a1_spread,spread_pct=0.2225,,2026-11-30T14:37:00Z,9:30
-BEZ,6.42,-0.12162162162162167,a6_reverse_split_proxy,split_ratio_proxy=47.76;high_52w=306.6,a6;a8,2026-11-30T14:37:00Z,9:30
-AMKX,3.7949,-0.11987140636116901,a8_leveraged_etf,industry=(blank);description=2x leveraged exposure AMKR,a8,2026-11-30T14:37:00Z,9:30
-FRSX,0.3706,-0.11694510739856799,a5_compliance,financial_status_indicator=CC4;financial_status_description=Noncompliant,a5;a6,2026-11-30T14:37:00Z,9:30
-GP,1.6001,-0.11475409836065571,a3_prior_spike,peak_to_baseline_ratio=5.917;volume_spike_ratio=3134.25,,2026-11-30T14:37:00Z,9:30
-BFLR,0.0136,-0.11409395973154363,a2_atr,atr14_pct=1.10;atr3_pct=0.57,,2026-11-30T14:37:00Z,9:30
-SWVL,3.83,-0.11342592592592597,a1_spread,spread_pct=0.1332,,2026-11-30T14:37:00Z,9:30
-AKAN,4.59,-0.11293436293436293,a3_prior_spike,peak_to_baseline_ratio=8.118;volume_spike_ratio=1064.79,,2026-11-30T14:37:00Z,9:30
-TRUG,0.2301,-0.10730421686746987,a5_compliance,financial_status_indicator=CC4;financial_status_description=Noncompliant,a5;a6,2026-11-30T14:37:00Z,9:30
-SPRC,1.2301,-0.10678571428571426,a6_reverse_split_proxy,split_ratio_proxy=82.6;high_52w=101.7,a6,2026-11-30T14:37:00Z,9:30
-NRSN,1.6378,-0.10674157303370783,a3_prior_spike,peak_to_baseline_ratio=1.751;volume_spike_ratio=2321.84,,2026-11-30T14:37:00Z,9:30
-ASTT,2.4925,-0.10531594784353066,a6_reverse_split_proxy,split_ratio_proxy=17.72;high_52w=44.17,a6;a8,2026-11-30T14:37:00Z,9:30
+BEZ,3.495,-0.233983,a6_reverse_split_proxy,split_ratio_proxy=87.75,a6;a8,2026-12-01T14:37:19Z,9:30
+GELS,0.2548,-0.22276,a1_spread_pct,spread_pct=0.0867,,2026-12-01T14:37:19Z,9:30
+ACLZ,6.935,-0.202596,a7_thin_liquidity,reason=no_recent_real_trades,a8,2026-12-01T14:37:19Z,9:30
+FCHL,0.0083,-0.184466,a1_spread_pct,spread_pct=0.1446,,2026-12-01T14:37:19Z,9:30
+RMBC,6.2827,-0.18188,a7_thin_liquidity,reason=no_recent_real_trades,a8,2026-12-01T14:37:19Z,9:30
+SXTP,0.263,-0.163156,a1_spread_pct,spread_pct=0.1091,,2026-12-01T14:37:19Z,9:30
+CABO,2.61,-0.161981,a6_reverse_split_proxy,split_ratio_proxy=52.87,a6,2026-12-01T14:37:19Z,9:30
+MOB,1.3473,-0.159236,a7_thin_liquidity,ask_gap_pct=0.0526;last_real_price=1.33;reason=gap_exceeded,,2026-12-01T14:37:19Z,9:30
+HCAI,3.3,-0.157622,a1_spread_pct,spread_pct=0.0970,,2026-12-01T14:37:19Z,9:30
+RAYA,0.5993,-0.153814,a1_spread_pct,spread_pct=0.1748,,2026-12-01T14:37:19Z,9:30
+GGR,1.84,-0.152074,a1_spread_pct,spread_pct=0.2989,,2026-12-01T14:37:19Z,9:30
+GDTC,0.6222,-0.147671,a1_spread_pct,spread_pct=0.2238,,2026-12-01T14:37:19Z,9:30
+QNME,0.1249,-0.146667,a5_compliance,financial_status_indicator=CC4;financial_status_description=Noncompliant,a5,2026-12-01T14:37:19Z,9:30
+VWAV,0.0144,-0.144578,a1_spread_pct,spread_pct=0.1250,,2026-12-01T14:37:19Z,9:30
+JBLG,6.5554,-0.142692,a7_thin_liquidity,reason=no_recent_real_trades,a8,2026-12-01T14:37:19Z,9:30
+AEI,3.4724,-0.133939,a3_prior_spike,peak_to_baseline_ratio=1.454;volume_spike_ratio=835.59,,2026-12-01T14:37:19Z,9:30
+TOPP,0.3929,-0.13248,a1_spread_pct,spread_pct=0.1245,,2026-12-01T14:37:19Z,9:30
+POM,2.545,-0.131944,a3_prior_spike,peak_to_baseline_ratio=2.177;volume_spike_ratio=40.50,,2026-12-01T14:37:19Z,9:30
+BOXL,0.5181,-0.129623,a1_spread_pct,spread_pct=0.1544,,2026-12-01T14:37:19Z,9:30
+SCNI,1.58,-0.129093,a1_spread_pct,spread_pct=0.1329,,2026-12-01T14:37:19Z,9:30
+MSTZ,6.2894,-0.128552,a3_prior_spike,peak_to_baseline_ratio=2.702;volume_spike_ratio=1.21,,2026-12-01T14:37:19Z,9:30
+RMSG,0.1928,-0.121459,a3_prior_spike,peak_to_baseline_ratio=1.413;volume_spike_ratio=1204.97,,2026-12-01T14:37:19Z,9:30
+NICM,4.29,-0.121212,a1_spread_pct,spread_pct=0.2331,,2026-12-01T14:37:19Z,9:30
+GNLN,0.588,-0.118262,a1_spread_pct,spread_pct=0.1616,,2026-12-01T14:37:19Z,9:30
+MNDR,1.235,-0.115942,a3_prior_spike,peak_to_baseline_ratio=1.451;volume_spike_ratio=138.16,,2026-12-01T14:37:19Z,9:30
+SVRE,0.91,-0.115288,a3_prior_spike,peak_to_baseline_ratio=2.005;volume_spike_ratio=3509.28,,2026-12-01T14:37:19Z,9:30
+NIOG,3.25,-0.114514,a8_leveraged_etf,industry=Investment Trusts Or Mutual Funds;description_marker=2x leveraged exposure,a8,2026-12-01T14:37:19Z,9:30
+OPTT,0.136,-0.111675,a1_spread_pct,spread_pct=0.1625,,2026-12-01T14:37:19Z,9:30
+IMTE,0.3272,-0.111553,a1_spread_pct,spread_pct=0.2075,,2026-12-01T14:37:19Z,9:30
+BFLR,0.0145,-0.111111,a2_atr_guardrail,atr_14_pct=0.9305;atr_3_pct=0.4641,,2026-12-01T14:37:19Z,9:30
+EO,0.8083,-0.110974,a6_reverse_split_proxy,split_ratio_proxy=28.58,a6,2026-12-01T14:37:19Z,9:30
+RDDC,3.7545,-0.105074,a7_thin_liquidity,reason=no_recent_real_trades,a8,2026-12-01T14:37:19Z,9:30
+FEBO,0.4899,-0.101245,a1_spread_pct,spread_pct=0.1764,,2026-12-01T14:37:19Z,9:30
+BGLC,1.185,-0.100775,a3_prior_spike,peak_to_baseline_ratio=1.923;volume_spike_ratio=14462.64,,2026-12-01T14:37:19Z,9:30
