@@ -1,2 +1,2 @@
 timestamp_utc,symbol,old_target,new_target,peak_price,low_since_buy,decay_pct,reason
-2026-12-02T14:40:00Z,INN,7.02,7.02,6.70,6.57,0.05,initial_target_matches_decay_no_change
+2026-12-02T20:36:09Z,INN,7.02,6.82,6.83,6.64,0.02,decay_target_after_330pm_bracket
