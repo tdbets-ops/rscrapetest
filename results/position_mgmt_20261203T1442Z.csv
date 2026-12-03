@@ -1,0 +1,8 @@
+timestamp_utc,symbol,old_target,new_target,peak_price,low_since_buy,decay_pct,reason
+2026-12-03T14:42:00Z,INN,7.02,7.02,6.83,6.64,0.05,no_change;decay_target=7.02;trailing_target=6.70;sessions_held=1;dd=0.0045
+2026-12-03T14:42:00Z,ASPI,2.19,2.19,,,0.05,no_change_just_placed;decay_target=2.19;trailing_na_insufficient_bars
+2026-12-03T14:42:00Z,NAKA,3.62,3.62,,,0.05,no_change_just_placed;decay_target=3.62;trailing_na_insufficient_bars
+2026-12-03T14:42:00Z,DJT,4.41,4.41,,,0.05,no_change_just_placed;decay_target=4.41;trailing_na_insufficient_bars
+2026-12-03T14:42:00Z,UPXI,0.47,0.47,,,0.05,no_change_just_placed;decay_target=0.470;trailing_na_insufficient_bars
+2026-12-03T14:42:00Z,ABTC,4.79,4.79,,,0.05,no_change_just_placed;decay_target=4.79;trailing_na_insufficient_bars
+2026-12-03T14:42:00Z,ZOOZ,4.27,,4.18,4.18,0.05,closed_same_cycle;sell_filled_at_4.27;roi_pct=5.05
