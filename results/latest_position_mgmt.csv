@@ -1,2 +1,5 @@
 timestamp_utc,symbol,old_target,new_target,peak_price,low_since_buy,decay_pct,reason
-20261204T1336Z,INN,6.82,7.02,6.865,6.635,0.05,decay_target_new_day_reset
+2026-12-04T14:41:00Z,INN,7.02,7.02,6.865,6.635,0.05,no_change;decay_target=7.02;trailing_target=6.73;sessions_held=2;dd=0.0135
+2026-12-04T14:41:00Z,BDJ,8.98,8.98,,,0.05,no_change_just_placed;decay_target=8.98;trailing_na_insufficient_bars
+2026-12-04T14:41:00Z,TROO,1.45,1.45,,,0.05,no_change_just_placed;decay_target=1.45;trailing_na_insufficient_bars
+2026-12-04T14:41:00Z,SFWL,5.11,5.12,,,0.05,decay_target_update_just_placed;rounding_diff_avg_buy_price_vs_fill;old=5.11;new=5.12

@@ -1,0 +1,4 @@
+symbol,quantity,avg_fill_price,limit_sell_price,last_price_bracket,pct_change_bracket,spread_pct,atr14_pct,atr3_pct,prior_spike_ratio,volume_spike_ratio,days_since_earnings,financial_status_indicator,financial_status_description,split_ratio_proxy,ask_gap_pct,industry,buy_order_id,sell_order_id
+BDJ,1,8.545000,8.98,8.56,-0.12397119341563786,0.00234,0.01931,0.01797,1.071,1.44,no_data,CA0,,1.1624,-0.00058,Investment Trusts/Mutual Funds,6b12d027-fbf6-4cf5-809f-0f01b746e92f,6b12d05a-4101-489f-b06b-cf557bef987d
+TROO,3,1.378500,1.45,1.39,-0.11612903225806448,0.03597,0.1812,0.1655,1.347,4.18,no_data,CC0,,3.80,0.01439,Finance/Rental/Leasing,6b12d041-c2e1-4861-80ef-668e1062e7b3,6b12d05b-c6db-4e7b-8921-f32069347229
+SFWL,1,4.865100,5.11,4.90,-0.10587204846538441,0.02653,0.1257,0.1199,1.145,22.17,no_data,CC0,,3.612,0.0,Air Freight/Couriers,6b12d043-08b0-4aad-8c55-ec97483c8bd9,6b12d05c-0a85-4221-aae4-f708b0aaa90d
